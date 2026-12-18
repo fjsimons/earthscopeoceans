@@ -2,7 +2,7 @@
 DataPoint object class
 
 @author Jonah Rubin and Frederik J Simons 04/17/2024
-Last modified by Frederik J Simons 09/08/2026
+Last modified by Frederik J Simons 12/17/2026
 */
 
 const JAMSTEC_FLOATS = [
@@ -19,7 +19,7 @@ const PRINCETON_FLOATS = [
 const SUSTECH_FLOATS = [
 ];
 const STANFORD_FLOATS = [
-    "R0002", "R0004", "R0007"
+    "R0002"
 ];
 const OBSERVATORIO_FLOATS = [
     "T0095","T0096","T0097","T0098","T0099","U0106","U0107","U0108"
@@ -33,7 +33,7 @@ const DEAD_FLOATS = [
     "R0065", "R0066", "R0067", "R0071", "R0072", "P0026", "P0028",
     "P0029", "P0031", "P0032", "P0033", "P0035", "P0036", "P0037",
     "P0038", "T0102", "P0040", "P0044", "R0061", "R0062", "R0069",
-    "R0073", "T0100", "P0056", "P0023"
+    "R0073", "T0100", "P0056", "P0023", "R0004", "R0007"
 ];
 // Anything you wish to hide?
 const NO_FLOATS = [
